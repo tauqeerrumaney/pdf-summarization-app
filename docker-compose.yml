@@ -1,0 +1,18 @@
+services:
+  backend:
+    build: ./backend
+    container_name: pdf_summarizer_backend
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    # volumes removed for production mode
+
+  frontend:
+    build: ./frontend
+    container_name: pdf_summarizer_frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    # volumes removed for production mode

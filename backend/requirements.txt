@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+PyPDF2
+transformers
+openai
+python-multipart
+torch
+nltk
+
+
